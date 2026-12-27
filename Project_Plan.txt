@@ -1,0 +1,5 @@
+# Project Plan
+
+Phase 1: Planning       - Week 1-2
+Phase 2: Execution      - Week 3-6
+Phase 3: Review         - Week 7
